@@ -1,0 +1,14 @@
+export const metadata = {
+  title: "Ana Paula Valen | TAG, Neurociência e Mindfulness",
+  description: "Psicóloga com foco em TAG, neurociência e mindfulness.",
+};
+
+import "./globals.css";
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="pt-BR">
+      <body>{children}</body>
+    </html>
+  );
+}
